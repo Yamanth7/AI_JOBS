@@ -1,0 +1,1140 @@
+[
+  {
+    "candidate_id": "CAND_0000041",
+    "profile": {
+      "anonymized_name": "Kavya Pillai",
+      "headline": "Full Stack Developer | Building with React, Node.js & TypeScript",
+      "summary": "Software engineer with 4.3 years of experience. I work across the stack, mostly in React, Node.js, and TypeScript, building SaaS applications and microservices. I'm strong on frontend architecture and state management, but equally comfortable in backend RESTful API design and SQL databases. I've been learning about generative AI — built a small chatbot using LangChain and standard open-source models, and experimented with retrieval-augmented generation. Looking for full-stack titles where I can contribute to core features and collaborate on modern engineering patterns.",
+      "location": "Bhopal, Madhya Pradesh",
+      "country": "India",
+      "years_of_experience": 4.3,
+      "current_title": "Full Stack Developer",
+      "current_company": "Infosys",
+      "current_company_size": "10001+",
+      "current_industry": "IT Services"
+    },
+    "career_history": [
+      {
+        "company": "Infosys",
+        "title": "Full Stack Developer",
+        "start_date": "2023-09-10",
+        "end_date": null,
+        "duration_months": 33,
+        "is_current": true,
+        "industry": "IT Services",
+        "company_size": "10001+",
+        "description": "Full-stack web application development at a SaaS company. Built React-based admin interfaces and the Node.js REST API backing them. Worked across the stack: frontend components, REST endpoint design, PostgreSQL schema, deployment via Docker/Kubernetes. Comfortable in most parts of a typical web stack though my comfort zone is the backend and database side. Recent learning has been on the testing and CI/CD discipline."
+      },
+      {
+        "company": "Zomato",
+        "title": "Software Engineer",
+        "start_date": "2021-03-21",
+        "end_date": "2023-09-10",
+        "duration_months": 30,
+        "is_current": false,
+        "industry": "Food Delivery",
+        "company_size": "5001-10000",
+        "description": "Full-stack web application development at a SaaS company. Built React-based admin interfaces and the Node.js REST API backing them. Worked across the stack: frontend components, REST endpoint design, PostgreSQL schema, deployment via Docker/Kubernetes. Comfortable in most parts of a typical web stack though my comfort zone is the backend and database side. Recent learning has been on the testing and CI/CD discipline."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Amity University",
+        "degree": "B.E.",
+        "field_of_study": "Engineering Physics",
+        "start_year": 2017,
+        "end_year": 2021,
+        "grade": "8.18 CGPA",
+        "tier": "tier_3"
+      }
+    ],
+    "skills": [
+      {
+        "name": "React",
+        "proficiency": "advanced",
+        "endorsements": 14,
+        "duration_months": 33
+      },
+      {
+        "name": "Node.js",
+        "proficiency": "advanced",
+        "endorsements": 8,
+        "duration_months": 30
+      },
+      {
+        "name": "TypeScript",
+        "proficiency": "intermediate",
+        "endorsements": 10,
+        "duration_months": 24
+      },
+      {
+        "name": "PostgreSQL",
+        "proficiency": "intermediate",
+        "endorsements": 12,
+        "duration_months": 18
+      },
+      {
+        "name": "Docker",
+        "proficiency": "beginner",
+        "endorsements": 6,
+        "duration_months": 12
+      },
+      {
+        "name": "Git",
+        "proficiency": "advanced",
+        "endorsements": 22,
+        "duration_months": 48
+      },
+      {
+        "name": "REST APIs",
+        "proficiency": "advanced",
+        "endorsements": 19,
+        "duration_months": 36
+      }
+    ],
+    "certifications": [],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "professional"
+      },
+      {
+        "language": "Hindi",
+        "proficiency": "professional"
+      }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 78.5,
+      "signup_date": "2023-12-18",
+      "last_active_date": "2026-04-18",
+      "open_to_work_flag": true,
+      "profile_views_received_30d": 45,
+      "applications_submitted_30d": 10,
+      "recruiter_response_rate": 0.62,
+      "avg_response_time_hours": 36.5,
+      "skill_assessment_scores": {},
+      "connection_count": 312,
+      "endorsements_received": 14,
+      "notice_period_days": 30,
+      "expected_salary_range_inr_lpa": {
+        "min": 12.0,
+        "max": 18.0
+      },
+      "preferred_work_mode": "hybrid",
+      "willing_to_relocate": true,
+      "github_activity_score": 42.1,
+      "search_appearance_30d": 88,
+      "saved_by_recruiters_30d": 4,
+      "interview_completion_rate": 0.85,
+      "offer_acceptance_rate": 0.9,
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": true
+    }
+  },
+  {
+    "candidate_id": "CAND_0000042",
+    "profile": {
+      "anonymized_name": "Rohit Nair",
+      "headline": "DevOps Engineer | Cloud, CI/CD & Infrastructure",
+      "summary": "DevOps Engineer with 3.9 years of experience in cloud infrastructure automation, CI/CD pipelines, and microservices deployment. Experienced with AWS, Terraform, Docker, and Kubernetes. Strong background in system administration and scripting (Python, Bash). Most of my work has focused on reducing manual deploy cycles and improving overall cluster reliability. Keen interest in modern configuration-management models and robust instrumentation setups. Open to remote or hybrid positions.",
+      "location": "Thiruvananthapuram, Kerala",
+      "country": "India",
+      "years_of_experience": 3.9,
+      "current_title": "DevOps Engineer",
+      "current_company": "Wipro",
+      "current_company_size": "10001+",
+      "current_industry": "IT Services"
+    },
+    "career_history": [
+      {
+        "company": "Wipro",
+        "title": "DevOps Engineer",
+        "start_date": "2022-08-02",
+        "end_date": null,
+        "duration_months": 46,
+        "is_current": true,
+        "industry": "IT Services",
+        "company_size": "10001+",
+        "description": "Full-stack web application development at a SaaS company. Built React-based admin interfaces and the Node.js REST API backing them. Worked across the stack: frontend components, REST endpoint design, PostgreSQL schema, deployment via Docker/Kubernetes. Comfortable in most parts of a typical web stack though my comfort zone is the backend and database side. Recent learning has been on the testing and CI/CD discipline."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Tier-3 Engineering College",
+        "degree": "B.Tech",
+        "field_of_study": "Information Technology",
+        "start_year": 2018,
+        "end_year": 2022,
+        "grade": "8.11 CGPA",
+        "tier": "tier_4"
+      }
+    ],
+    "skills": [
+      {
+        "name": "AWS",
+        "proficiency": "advanced",
+        "endorsements": 9,
+        "duration_months": 36
+      },
+      {
+        "name": "Terraform",
+        "proficiency": "intermediate",
+        "endorsements": 6,
+        "duration_months": 24
+      },
+      {
+        "name": "Docker",
+        "proficiency": "advanced",
+        "endorsements": 12,
+        "duration_months": 30
+      },
+      {
+        "name": "Kubernetes",
+        "proficiency": "intermediate",
+        "endorsements": 8,
+        "duration_months": 18
+      },
+      {
+        "name": "CI/CD",
+        "proficiency": "advanced",
+        "endorsements": 14,
+        "duration_months": 36
+      },
+      {
+        "name": "Python",
+        "proficiency": "intermediate",
+        "endorsements": 7,
+        "duration_months": 24
+      }
+    ],
+    "certifications": [
+      {
+        "name": "AWS Certified Solutions Architect",
+        "issuer": "AWS",
+        "year": 2024
+      }
+    ],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "professional"
+      },
+      {
+        "language": "Malayalam",
+        "proficiency": "native"
+      }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 68.1,
+      "signup_date": "2023-03-07",
+      "last_active_date": "2026-05-15",
+      "open_to_work_flag": true,
+      "profile_views_received_30d": 32,
+      "applications_submitted_30d": 5,
+      "recruiter_response_rate": 0.55,
+      "avg_response_time_hours": 42.1,
+      "skill_assessment_scores": {},
+      "connection_count": 194,
+      "endorsements_received": 11,
+      "notice_period_days": 30,
+      "expected_salary_range_inr_lpa": {
+        "min": 10.0,
+        "max": 16.0
+      },
+      "preferred_work_mode": "remote",
+      "willing_to_relocate": true,
+      "github_activity_score": 15.4,
+      "search_appearance_30d": 62,
+      "saved_by_recruiters_30d": 3,
+      "interview_completion_rate": 0.72,
+      "offer_acceptance_rate": 0.8,
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": false
+    }
+  },
+  {
+    "candidate_id": "CAND_0000043",
+    "profile": {
+      "anonymized_name": "Mira Chatterjee",
+      "headline": "Business Analyst | Process & Product Optimization",
+      "summary": "Business Analyst with 7.2 years of experience analyzing business requirements, documenting workflows, and delivering solutions that improve operational efficiency. Strong background in stakeholder consultation, data modeling, and process re-engineering. Experienced with SQL, Excel, Jira, and various BI tools. Looking to grow into a Product Owner or senior Business Analyst role at a product-centric organization.",
+      "location": "Kolkata, West Bengal",
+      "country": "India",
+      "years_of_experience": 7.2,
+      "current_title": "Business Analyst",
+      "current_company": "Infosys",
+      "current_company_size": "10001+",
+      "current_industry": "IT Services"
+    },
+    "career_history": [
+      {
+        "company": "Infosys",
+        "title": "Business Analyst",
+        "start_date": "2019-05-27",
+        "end_date": null,
+        "duration_months": 85,
+        "is_current": true,
+        "industry": "IT Services",
+        "company_size": "10001+",
+        "description": "Business analyst at a consulting firm, working primarily with retail and CPG clients. Conducted business diagnostics, process re-engineering work, and digital transformation strategy projects. Strong on stakeholder management, structured problem-solving, and the typical consulting toolkit (slide-craft, Excel modeling, executive communication)."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Symbiosis International",
+        "degree": "MBA",
+        "field_of_study": "Finance & Operations",
+        "start_year": 2017,
+        "end_year": 2019,
+        "grade": "6.59 CGPA",
+        "tier": "tier_3"
+      }
+    ],
+    "skills": [
+      {
+        "name": "SQL",
+        "proficiency": "advanced",
+        "endorsements": 14,
+        "duration_months": 48
+      },
+      {
+        "name": "Excel",
+        "proficiency": "advanced",
+        "endorsements": 20,
+        "duration_months": 72
+      },
+      {
+        "name": "Agile",
+        "proficiency": "advanced",
+        "endorsements": 8,
+        "duration_months": 36
+      },
+      {
+        "name": "Jira",
+        "proficiency": "advanced",
+        "endorsements": 10,
+        "duration_months": 48
+      },
+      {
+        "name": "Requirements Gathering",
+        "proficiency": "expert",
+        "endorsements": 15,
+        "duration_months": 60
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Scrum Product Owner",
+        "issuer": "Scrum Alliance",
+        "year": 2023
+      }
+    ],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "native"
+      },
+      {
+        "language": "Bengali",
+        "proficiency": "native"
+      }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 75.3,
+      "signup_date": "2025-06-17",
+      "last_active_date": "2026-06-02",
+      "open_to_work_flag": false,
+      "profile_views_received_30d": 12,
+      "applications_submitted_30d": 2,
+      "recruiter_response_rate": 0.4,
+      "avg_response_time_hours": 48.4,
+      "skill_assessment_scores": {},
+      "connection_count": 297,
+      "endorsements_received": 52,
+      "notice_period_days": 60,
+      "expected_salary_range_inr_lpa": {
+        "min": 12.0,
+        "max": 18.0
+      },
+      "preferred_work_mode": "hybrid",
+      "willing_to_relocate": false,
+      "github_activity_score": -1,
+      "search_appearance_30d": 45,
+      "saved_by_recruiters_30d": 2,
+      "interview_completion_rate": 0.8,
+      "offer_acceptance_rate": 0.7,
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": true
+    }
+  },
+  {
+    "candidate_id": "CAND_0000044",
+    "profile": {
+      "anonymized_name": "Ishaan Joshi",
+      "headline": "Junior ML Engineer | Computer Vision & NLP Enthusiast",
+      "summary": "Highly motivated Junior Machine Learning Engineer with 1.1 years of experience in building and deploying ML pipelines. Comfortable with Python, PyTorch, scikit-learn, and SQL. Completed projects in image classification, object detection (YOLO), and basic language parsing. Proficient in data cleaning, engineering relevant signals, and running downstream evals. Eager to take on challenging roles that will grow my applied machine learning and system engineering skills.",
+      "location": "Bhubaneswar, Odisha",
+      "country": "India",
+      "years_of_experience": 1.1,
+      "current_title": "Junior ML Engineer",
+      "current_company": "Wipro",
+      "current_company_size": "10001+",
+      "current_industry": "IT Services"
+    },
+    "career_history": [
+      {
+        "company": "Wipro",
+        "title": "Junior ML Engineer",
+        "start_date": "2025-05-02",
+        "end_date": null,
+        "duration_months": 13,
+        "is_current": true,
+        "industry": "IT Services",
+        "company_size": "10001+",
+        "description": "Trained and shipped multiple simple classifiers and regression models for our internal product analytics. Built data preprocessing pipelines using pandas and scikit-learn. Comfortable running basic inference and building CLI tools to automate model updates."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Tier-3 Engineering College",
+        "degree": "B.Tech",
+        "field_of_study": "Information Technology",
+        "start_year": 2021,
+        "end_year": 2025,
+        "grade": "8.23 CGPA",
+        "tier": "tier_4"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "advanced",
+        "endorsements": 8,
+        "duration_months": 24
+      },
+      {
+        "name": "PyTorch",
+        "proficiency": "intermediate",
+        "endorsements": 6,
+        "duration_months": 12
+      },
+      {
+        "name": "Scikit-Learn",
+        "proficiency": "intermediate",
+        "endorsements": 10,
+        "duration_months": 18
+      },
+      {
+        "name": "YOLO",
+        "proficiency": "intermediate",
+        "endorsements": 4,
+        "duration_months": 9
+      },
+      {
+        "name": "SQL",
+        "proficiency": "intermediate",
+        "endorsements": 9,
+        "duration_months": 12
+      }
+    ],
+    "certifications": [],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "professional"
+      },
+      {
+        "language": "Odia",
+        "proficiency": "native"
+      }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 63.1,
+      "signup_date": "2025-09-23",
+      "last_active_date": "2026-06-03",
+      "open_to_work_flag": true,
+      "profile_views_received_30d": 19,
+      "applications_submitted_30d": 8,
+      "recruiter_response_rate": 0.45,
+      "avg_response_time_hours": 30.2,
+      "skill_assessment_scores": {},
+      "connection_count": 86,
+      "endorsements_received": 14,
+      "notice_period_days": 30,
+      "expected_salary_range_inr_lpa": {
+        "min": 6.0,
+        "max": 9.5
+      },
+      "preferred_work_mode": "remote",
+      "willing_to_relocate": true,
+      "github_activity_score": 38.2,
+      "search_appearance_30d": 34,
+      "saved_by_recruiters_30d": 2,
+      "interview_completion_rate": 0.92,
+      "offer_acceptance_rate": 0.85,
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": true
+    }
+  },
+  {
+    "candidate_id": "CAND_0000045",
+    "profile": {
+      "anonymized_name": "Diya Sen",
+      "headline": "Marketing Manager | B2B demand gen & performance marketing",
+      "summary": "Marketing Manager with 10+ years of experience leading cross-functional teams to exceed demand-gen targets. Deep expertise in performance marketing, content strategy, SEO, and sales integration (closed-loop reporting). Successfully managed annual budgets exceeding $500K with demonstrable CAC reductions. Passionate about testing new acquisition channels and setting up thorough digital-attribution mechanics.",
+      "location": "Kochi, Kerala",
+      "country": "India",
+      "years_of_experience": 10.0,
+      "current_title": "Marketing Manager",
+      "current_company": "Dunder Mifflin",
+      "current_company_size": "201-500",
+      "current_industry": "Paper Products"
+    },
+    "career_history": [
+      {
+        "company": "Dunder Mifflin",
+        "title": "Marketing Manager",
+        "start_date": "2022-03-19",
+        "end_date": null,
+        "duration_months": 51,
+        "is_current": true,
+        "industry": "Paper Products",
+        "company_size": "201-500",
+        "description": "Led the marketing team of 4. Evolved our enterprise demand-gen process, shifting from simple outbound cold-outreach support to digital inbound-lead capture. Initiated content hubs and structured target email nurtures that drove 30% pipeline additions year-over-year. Managed performance marketing budgets cleanly."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Generic State University",
+        "degree": "MBA",
+        "field_of_study": "Marketing",
+        "start_year": 2010,
+        "end_year": 2012,
+        "grade": "81%",
+        "tier": "tier_4"
+      }
+    ],
+    "skills": [
+      {
+        "name": "B2B Marketing",
+        "proficiency": "expert",
+        "endorsements": 25,
+        "duration_months": 120
+      },
+      {
+        "name": "Performance Marketing",
+        "proficiency": "advanced",
+        "endorsements": 18,
+        "duration_months": 84
+      },
+      {
+        "name": "SEO",
+        "proficiency": "advanced",
+        "endorsements": 14,
+        "duration_months": 60
+      },
+      {
+        "name": "Lead Generation",
+        "proficiency": "expert",
+        "endorsements": 30,
+        "duration_months": 96
+      },
+      {
+        "name": "Google Analytics",
+        "proficiency": "advanced",
+        "endorsements": 12,
+        "duration_months": 72
+      }
+    ],
+    "certifications": [],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "professional"
+      },
+      {
+        "language": "Hindi",
+        "proficiency": "conversational"
+      }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 59.7,
+      "signup_date": "2025-09-25",
+      "last_active_date": "2026-05-18",
+      "open_to_work_flag": false,
+      "profile_views_received_30d": 18,
+      "applications_submitted_30d": 0,
+      "recruiter_response_rate": 0.52,
+      "avg_response_time_hours": 131.1,
+      "skill_assessment_scores": {},
+      "connection_count": 552,
+      "endorsements_received": 18,
+      "notice_period_days": 60,
+      "expected_salary_range_inr_lpa": {
+        "min": 12.0,
+        "max": 18.0
+      },
+      "preferred_work_mode": "hybrid",
+      "willing_to_relocate": false,
+      "github_activity_score": -1,
+      "search_appearance_30d": 54,
+      "saved_by_recruiters_30d": 1,
+      "interview_completion_rate": 0.73,
+      "offer_acceptance_rate": 0.8,
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": false
+    }
+  },
+  {
+    "candidate_id": "CAND_0000046",
+    "profile": {
+      "anonymized_name": "Arjun Rao",
+      "headline": "MLOps Engineer | Cloud Pipelines & Model Orchestration",
+      "summary": "MLOps Engineer with 3.9 years of experience crossing system automation, backend APIs, and machine learning deployments. Well-versed in Docker, Kubernetes, Kubeflow, Weights & Biases, and CI/CD. Focused on streamlining model packaging, minimizing serving latencies, and establishing reproducible training pipelines. Comfortable across Python, Bash, and infrastructure-as-code tooling (Terraform). Deep interest in robust ML-system instrumentation and cluster reliability.",
+      "location": "Kolkata, West Bengal",
+      "country": "India",
+      "years_of_experience": 3.9,
+      "current_title": "MLOps Engineer",
+      "current_company": "Infosys",
+      "current_company_size": "10001+",
+      "current_industry": "IT Services"
+    },
+    "career_history": [
+      {
+        "company": "Infosys",
+        "title": "MLOps/DevOps Engineer",
+        "start_date": "2023-06-12",
+        "end_date": null,
+        "duration_months": 36,
+        "is_current": true,
+        "industry": "IT Services",
+        "company_size": "10001+",
+        "description": "Built automated container delivery pipelines for our analytical models. Maintained Kubernetes clusters executing offline batch inference jobs. Evolved monitoring systems using custom metrics exporters to track prediction drift."
+      }
+    ],
+    "education": [
+      {
+        "institution": "VJTI Mumbai",
+        "degree": "B.E.",
+        "field_of_study": "Artificial Intelligence",
+        "start_year": 2017,
+        "end_year": 2021,
+        "grade": "9.11 CGPA",
+        "tier": "tier_2"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Docker",
+        "proficiency": "advanced",
+        "endorsements": 8,
+        "duration_months": 30
+      },
+      {
+        "name": "Kubernetes",
+        "proficiency": "intermediate",
+        "endorsements": 12,
+        "duration_months": 24
+      },
+      {
+        "name": "Kubeflow",
+        "proficiency": "intermediate",
+        "endorsements": 6,
+        "duration_months": 18
+      },
+      {
+        "name": "Weights & Biases",
+        "proficiency": "advanced",
+        "endorsements": 10,
+        "duration_months": 18
+      },
+      {
+        "name": "CI/CD",
+        "proficiency": "advanced",
+        "endorsements": 14,
+        "duration_months": 36
+      },
+      {
+        "name": "Python",
+        "proficiency": "advanced",
+        "endorsements": 15,
+        "duration_months": 40
+      }
+    ],
+    "certifications": [],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "professional"
+      },
+      {
+        "language": "Bengali",
+        "proficiency": "conversational"
+      }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 71.0,
+      "signup_date": "2023-03-07",
+      "last_active_date": "2026-05-24",
+      "open_to_work_flag": true,
+      "profile_views_received_30d": 45,
+      "applications_submitted_30d": 4,
+      "recruiter_response_rate": 0.58,
+      "avg_response_time_hours": 112.3,
+      "skill_assessment_scores": {
+        "Docker": 65.2,
+        "Kubernetes": 58.1
+      },
+      "connection_count": 282,
+      "endorsements_received": 19,
+      "notice_period_days": 90,
+      "expected_salary_range_inr_lpa": {
+        "min": 12.0,
+        "max": 18.0
+      },
+      "preferred_work_mode": "hybrid",
+      "willing_to_relocate": false,
+      "github_activity_score": 38.6,
+      "search_appearance_30d": 136,
+      "saved_by_recruiters_30d": 6,
+      "interview_completion_rate": 0.61,
+      "offer_acceptance_rate": 0.65,
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": true
+    }
+  },
+  {
+    "candidate_id": "CAND_0000047",
+    "profile": {
+      "anonymized_name": "Pooja Pandey",
+      "headline": "Junior Project Manager | Resource Allocation & Delivery",
+      "summary": "Project Coordinator / Scrum Master with 1.1 years of experience driving project outcomes within agile setups. Skilled at holding standups, tracking task burn-down, and removing team impediments. Recent projects include migrating workflow logging systems and coordinating cross-functional designer-to-developer handoffs. Highly organized and effective at operational stakeholder alignment.",
+      "location": "Noida, Uttar Pradesh",
+      "country": "India",
+      "years_of_experience": 1.1,
+      "current_title": "Project Coordinator",
+      "current_company": "Wipro",
+      "current_company_size": "10001+",
+      "current_industry": "IT Services"
+    },
+    "career_history": [
+      {
+        "company": "Wipro",
+        "title": "Project Coordinator",
+        "start_date": "2025-05-02",
+        "end_date": null,
+        "duration_months": 13,
+        "is_current": true,
+        "industry": "IT Services",
+        "company_size": "10001+",
+        "description": "Coordinated agile rituals across 3 small development sub-teams. Managed tickets in JIRA, and mapped sprint plans against launch milestones set by leadership. Helped lower cycle times by resolving team blockers early."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Symbiosis International",
+        "degree": "MBA",
+        "field_of_study": "Project Management",
+        "start_year": 2023,
+        "end_year": 2025,
+        "grade": "7.85 CGPA",
+        "tier": "tier_3"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Scrum",
+        "proficiency": "advanced",
+        "endorsements": 10,
+        "duration_months": 13
+      },
+      {
+        "name": "Jira",
+        "proficiency": "advanced",
+        "endorsements": 8,
+        "duration_months": 18
+      },
+      {
+        "name": "Agile Methodologies",
+        "proficiency": "advanced",
+        "endorsements": 12,
+        "duration_months": 15
+      },
+      {
+        "name": "Project Tracking",
+        "proficiency": "intermediate",
+        "endorsements": 5,
+        "duration_months": 13
+      }
+    ],
+    "certifications": [],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "professional"
+      },
+      {
+        "language": "Hindi",
+        "proficiency": "native"
+      }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 51.2,
+      "signup_date": "2025-09-23",
+      "last_active_date": "2026-03-31",
+      "open_to_work_flag": false,
+      "profile_views_received_30d": 6,
+      "applications_submitted_30d": 7,
+      "recruiter_response_rate": 0.14,
+      "avg_response_time_hours": 13.2,
+      "skill_assessment_scores": {},
+      "connection_count": 120,
+      "endorsements_received": 5,
+      "notice_period_days": 60,
+      "expected_salary_range_inr_lpa": {
+        "min": 7.0,
+        "max": 11.5
+      },
+      "preferred_work_mode": "remote",
+      "willing_to_relocate": true,
+      "github_activity_score": -1,
+      "search_appearance_30d": 12,
+      "saved_by_recruiters_30d": 0,
+      "interview_completion_rate": 0.86,
+      "offer_acceptance_rate": 0.5,
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": false
+    }
+  },
+  {
+    "candidate_id": "CAND_0000048",
+    "profile": {
+      "anonymized_name": "Vivek Arora",
+      "headline": "Senior Data Scientist | Machine Learning & Analytics",
+      "summary": "Data Scientist / Machine Learning Engineer with 8.1 years of experience building predictive pipelines, ETL pipelines, and analytical engines. Proficient in Python, Spark, Hadoop, OpenCV, and scikit-learn. Extensive experience building production data pipelines and training neural networks. Adept at breaking down complex business problems and serving real-time predictions securely across distributed systems.",
+      "location": "Gurgaon, Haryana",
+      "country": "India",
+      "years_of_experience": 8.1,
+      "current_title": "Senior Data Scientist",
+      "current_company": "Cognizant",
+      "current_company_size": "10001+",
+      "current_industry": "IT Services"
+    },
+    "career_history": [
+      {
+        "company": "Cognizant",
+        "title": "Senior Data Scientist",
+        "start_date": "2021-11-19",
+        "end_date": null,
+        "duration_months": 55,
+        "is_current": true,
+        "industry": "IT Services",
+        "company_size": "10001+",
+        "description": "Led a small team of 3 data scientists. Evolved our core prediction suite, integrating distributed compute blocks with PySpark. Designed classification mechanics over irregular visual feeds using OpenCV and PyTorch layers."
+      }
+    ],
+    "education": [
+      {
+        "institution": "VIT Chennai",
+        "degree": "M.Tech",
+        "field_of_study": "Data Science",
+        "start_year": 2013,
+        "end_year": 2015,
+        "grade": "8.37 CGPA",
+        "tier": "tier_3"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Python",
+        "proficiency": "advanced",
+        "endorsements": 30,
+        "duration_months": 96
+      },
+      {
+        "name": "Machine Learning",
+        "proficiency": "advanced",
+        "endorsements": 25,
+        "duration_months": 72
+      },
+      {
+        "name": "Spark",
+        "proficiency": "intermediate",
+        "endorsements": 14,
+        "duration_months": 36
+      },
+      {
+        "name": "Hadoop",
+        "proficiency": "intermediate",
+        "endorsements": 10,
+        "duration_months": 24
+      },
+      {
+        "name": "OpenCV",
+        "proficiency": "advanced",
+        "endorsements": 18,
+        "duration_months": 48
+      },
+      {
+        "name": "Data Pipelines",
+        "proficiency": "advanced",
+        "endorsements": 15,
+        "duration_months": 60
+      }
+    ],
+    "certifications": [],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "professional"
+      },
+      {
+        "language": "Hindi",
+        "proficiency": "native"
+      }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 68.4,
+      "signup_date": "2023-12-20",
+      "last_active_date": "2026-05-24",
+      "open_to_work_flag": false,
+      "profile_views_received_30d": 22,
+      "applications_submitted_30d": 1,
+      "recruiter_response_rate": 0.69,
+      "avg_response_time_hours": 32.1,
+      "skill_assessment_scores": {},
+      "connection_count": 404,
+      "endorsements_received": 35,
+      "notice_period_days": 150,
+      "expected_salary_range_inr_lpa": {
+        "min": 18.0,
+        "max": 25.0
+      },
+      "preferred_work_mode": "flexible",
+      "willing_to_relocate": true,
+      "github_activity_score": 22.4,
+      "search_appearance_30d": 56,
+      "saved_by_recruiters_30d": 4,
+      "interview_completion_rate": 0.78,
+      "offer_acceptance_rate": 0.5,
+      "verified_email": true,
+      "verified_phone": false,
+      "linkedin_connected": false
+    }
+  },
+  {
+    "candidate_id": "CAND_0000049",
+    "profile": {
+      "anonymized_name": "Tara Saxena",
+      "headline": "UI/UX Designer | User Journeys & High-Fidelity Prototyping",
+      "summary": "Creative and analytical UX Designer with 6.8 years of experience. Fully comfortable across Figma, responsive structures, and design systems. Skilled at constructing functional typography systems and clear grid flows that developers love implementing. Experienced in B2 SaaS modules and user persona refinement.",
+      "location": "Kochi, Kerala",
+      "country": "India",
+      "years_of_experience": 6.8,
+      "current_title": "UI/UX Designer",
+      "current_company": "Initech",
+      "current_company_size": "51-200",
+      "current_industry": "Software"
+    },
+    "career_history": [
+      {
+        "company": "Initech",
+        "title": "UI/UX Designer",
+        "start_date": "2022-11-14",
+        "end_date": null,
+        "duration_months": 43,
+        "is_current": true,
+        "industry": "Software",
+        "company_size": "51-200",
+        "description": "Owned design assets and style updates across two digital products. Conducted user interviews and designed pixel-perfect dark/light screens tailored for dense tabular data dashboards."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Lovely Professional University",
+        "degree": "B.Des",
+        "field_of_study": "Visual Design",
+        "start_year": 2012,
+        "end_year": 2016,
+        "grade": "8.11 CGPA",
+        "tier": "tier_3"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Figma",
+        "proficiency": "expert",
+        "endorsements": 22,
+        "duration_months": 72
+      },
+      {
+        "name": "UI/UX Design",
+        "proficiency": "expert",
+        "endorsements": 18,
+        "duration_months": 80
+      },
+      {
+        "name": "Prototyping",
+        "proficiency": "advanced",
+        "endorsements": 14,
+        "duration_months": 60
+      },
+      {
+        "name": "Design Systems",
+        "proficiency": "advanced",
+        "endorsements": 12,
+        "duration_months": 48
+      }
+    ],
+    "certifications": [],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "native"
+      },
+      {
+        "language": "Malayalam",
+        "proficiency": "conversational"
+      }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 80.3,
+      "signup_date": "2023-12-08",
+      "last_active_date": "2026-03-30",
+      "open_to_work_flag": false,
+      "profile_views_received_30d": 21,
+      "applications_submitted_30d": 3,
+      "recruiter_response_rate": 0.59,
+      "avg_response_time_hours": 45.4,
+      "skill_assessment_scores": {},
+      "connection_count": 321,
+      "endorsements_received": 14,
+      "notice_period_days": 30,
+      "expected_salary_range_inr_lpa": {
+        "min": 10.0,
+        "max": 15.0
+      },
+      "preferred_work_mode": "hybrid",
+      "willing_to_relocate": false,
+      "github_activity_score": -1,
+      "search_appearance_30d": 54,
+      "saved_by_recruiters_30d": 2,
+      "interview_completion_rate": 0.49,
+      "offer_acceptance_rate": 0.6,
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": true
+    }
+  },
+  {
+    "candidate_id": "CAND_0000050",
+    "profile": {
+      "anonymized_name": "Ranveer Verma",
+      "headline": "Civil Design Engineer | Project & Onsite Supervision",
+      "summary": "Civil Engineer with 7.2 years of experience managing infrastructure layout approvals, material requirements planning, and onsite vendor compliance. Experienced in concrete structures, cost scheduling, and AutoCAD modeling. Looking for project engineering opportunities or technical advisory roles within infrastructure programs.",
+      "location": "Noida, Uttar Pradesh",
+      "country": "India",
+      "years_of_experience": 7.2,
+      "current_title": "Civil Design Engineer",
+      "current_company": "Wipro",
+      "current_company_size": "10001+",
+      "current_industry": "IT Services"
+    },
+    "career_history": [
+      {
+        "company": "Wipro",
+        "title": "Civil Design Consultant",
+        "start_date": "2025-02-01",
+        "end_date": null,
+        "duration_months": 16,
+        "is_current": true,
+        "industry": "IT Services",
+        "company_size": "10001+",
+        "description": "Reviewed concrete building plans. Coordinated local vendor procurement, and resolved structural inconsistencies under strict Ind-S standard structures. Prepared CAD outputs for local municipal approvals."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Symbiosis International",
+        "degree": "B.Tech",
+        "field_of_study": "Civil Engineering",
+        "start_year": 2011,
+        "end_year": 2015,
+        "grade": "6.59 CGPA",
+        "tier": "tier_3"
+      }
+    ],
+    "skills": [
+      {
+        "name": "AutoCAD",
+        "proficiency": "advanced",
+        "endorsements": 10,
+        "duration_months": 72
+      },
+      {
+        "name": "Structural Analysis",
+        "proficiency": "intermediate",
+        "endorsements": 8,
+        "duration_months": 48
+      },
+      {
+        "name": "Onsite Supervision",
+        "proficiency": "advanced",
+        "endorsements": 12,
+        "duration_months": 60
+      },
+      {
+        "name": "Project Estimation",
+        "proficiency": "intermediate",
+        "endorsements": 5,
+        "duration_months": 36
+      }
+    ],
+    "certifications": [],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "professional"
+      },
+      {
+        "language": "Hindi",
+        "proficiency": "native"
+      }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 40.5,
+      "signup_date": "2025-06-17",
+      "last_active_date": "2025-09-29",
+      "open_to_work_flag": false,
+      "profile_views_received_30d": 5,
+      "applications_submitted_30d": 1,
+      "recruiter_response_rate": 0.12,
+      "avg_response_time_hours": 48.4,
+      "skill_assessment_scores": {},
+      "connection_count": 97,
+      "endorsements_received": 3,
+      "notice_period_days": 60,
+      "expected_salary_range_inr_lpa": {
+        "min": 8.0,
+        "max": 12.0
+      },
+      "preferred_work_mode": "onsite",
+      "willing_to_relocate": false,
+      "github_activity_score": -1,
+      "search_appearance_30d": 15,
+      "saved_by_recruiters_30d": 0,
+      "interview_completion_rate": 0.67,
+      "offer_acceptance_rate": 0.5,
+      "verified_email": true,
+      "verified_phone": false,
+      "linkedin_connected": true
+    }
+  }
+]
